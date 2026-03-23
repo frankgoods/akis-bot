@@ -1,0 +1,5 @@
+How to host webapp locally (with express and self-signed cert):
+
+https://stackoverflow.com/questions/21397809/create-a-trusted-self-signed-ssl-certificate-for-localhost-for-use-with-expre/42298344#42298344
+
+see the "shortest solution", not the one accepted
